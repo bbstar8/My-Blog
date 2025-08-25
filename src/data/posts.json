@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "First Blog Post",
+    "content": "This is the content of the first blog post.",
+    "author": "John Doe",
+    "image": "https://via.placeholder.com/400x200"
+  },
+  {
+    "id": 2,
+    "title": "Second Blog Post",
+    "content": "This is another interesting blog post.",
+    "author": "Jane Smith",
+    "image": "https://via.placeholder.com/400x200"
+  }
+]
